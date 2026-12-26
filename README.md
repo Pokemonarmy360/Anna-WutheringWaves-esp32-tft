@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="1280" height="400" alt="Obsessed with Anna (WuWa) ESP32 Color TFT banner" src="PASTE_BANNER_URL_HERE" />
+  <img width="1280" height="400" alt="Obsessed with Anna (WuWa) ESP32 Color TFT banner" src="https://github.com/user-attachments/assets/ec98686a-54e9-4fca-907a-8881dad4c7a0" />
+
 </p>
 
 <h1 align="center">Obsessed with Anna (WuWa) — ESP32 Color TFT</h1>
@@ -14,7 +15,7 @@
 ## Preview
 
 <p align="center">
-  <img width="320" height="240" alt="Obsessed with Anna WuWa preview GIF" src="PASTE_GIF_URL_HERE" />
+  <img width="320" height="240" alt="Obsessed with Anna WuWa preview GIF" src="https://github.com/user-attachments/assets/b50d8005-1515-4830-a54d-86999567c05a" />
 </p>
 
 ---
