@@ -1,6 +1,5 @@
 <p align="center">
   <img width="1280" height="400" alt="Obsessed with Anna (WuWa) ESP32 Color TFT banner" src="https://github.com/user-attachments/assets/ec98686a-54e9-4fca-907a-8881dad4c7a0" />
-
 </p>
 
 <h1 align="center">Obsessed with Anna (WuWa) — ESP32 Color TFT</h1>
@@ -17,6 +16,11 @@
 <p align="center">
   <img width="320" height="240" alt="Obsessed with Anna WuWa preview GIF" src="https://github.com/user-attachments/assets/b50d8005-1515-4830-a54d-86999567c05a" />
 </p>
+
+> [!IMPORTANT]
+> **Download `video_data.h` from [Releases](https://github.com/Pokemonarmy360/wuwa-anna-esp32-tft/releases/latest)!**
+>
+> Because `video_data.h` stores `5.20 MB` of JPEG data as hex C text (`0xff,` = 5 characters per byte), the `.h` file is **`26.2 MB`** on disk — slightly above GitHub's `25 MB` repository web-upload cap. Grab `video_data.h` from the **Releases** tab and place it in the same folder as `wuwa-anna-esp32-tft.ino` and `partitions.csv` before compiling. *(When compiled, it shrinks straight back down to **`5.20 MB`** in ESP32 flash!)*
 
 ---
 
@@ -101,27 +105,28 @@ GPIO 1   -------------------------> T_CS      (optional touch, kept HIGH)
 > **Keep `partitions.csv` in the same folder as `wuwa-anna-esp32-tft.ino`!** Arduino IDE automatically picks it up when `Partition Scheme` is set to **`Custom`**.
 
 ### 3. Flash & Sync
-1. Open **`wuwa-anna-esp32-tft.ino`** (`video_data.h` opens as the second tab automatically).
-2. Click **Upload (→)**. *(Stuck on `Connecting........`? Hold **`BOOT`**, tap **`RST`**, release **`BOOT`**.)*
-3. Press **`RST`** when you hit Play to sync.
+1. Download **`video_data.h`** from **[Releases](https://github.com/Pokemonarmy360/wuwa-anna-esp32-tft/releases/latest)** and drop it beside **`wuwa-anna-esp32-tft.ino`** and **`partitions.csv`**.
+2. Open **`wuwa-anna-esp32-tft.ino`** (`video_data.h` opens as the second tab automatically).
+3. Click **Upload (→)**. *(Stuck on `Connecting........`? Hold **`BOOT`**, tap **`RST`**, release **`BOOT`**.)*
+4. Press **`RST`** when you hit Play to sync.
 
 ---
 
 ## Want to Make Your Own Smaller Copy (No Custom Partition)?
 
-`video_data.h` here is **`5.20 MB` flash binary (`~26.2 MB` as `.h` text)** so it needs the included `partitions.csv`. To make your own version that fits standard **`3.0 MB Huge APP`** (or swap in any other WuWa edit!), drop the MP4 into [**ESP32 Video2H**](https://pokemonarmy360.github.io/esp32-video2h/) and tap **`Full-Motion Anime`** (`15 FPS`, JPEG quality `75`).
+To make a lighter copy that fits standard **`3.0 MB Huge APP`** (or swap in any other WuWa edit!), drop the MP4 into [**ESP32 Video2H**](https://pokemonarmy360.github.io/esp32-video2h/) and tap **`Full-Motion Anime`** (`15 FPS`, JPEG quality `75`).
 
 ---
 
 ## Files
 
-| File | Description |
-| :--- | :--- |
-| `wuwa-anna-esp32-tft.ino` | Arduino sketch (deduplicated 320×240 @ 30 FPS MJPEG player) |
-| `partitions.csv` | Custom `8 MB app0` partition table (`~9.1 MB` total layout) |
-| `video_data.h` | 288 unique baseline `4:2:0` JPEGs mapped to 450 timeline frames (`5.20 MB` payload) |
-| `Obsessed with Anna{wuwa}.mp4` | Original `960×720` (`4:3`) source edit |
-| `LICENSE` | MIT License (code & docs only — see below) |
+| File | Where | Description |
+| :--- | :--- | :--- |
+| `wuwa-anna-esp32-tft.ino` | Repo | Arduino sketch (deduplicated 320×240 @ 30 FPS MJPEG player) |
+| `partitions.csv` | Repo | Custom `8 MB app0` partition table (`~9.1 MB` total layout) |
+| `video_data.h` | **[Releases](https://github.com/Pokemonarmy360/wuwa-anna-esp32-tft/releases/latest)** | 288 unique baseline `4:2:0` JPEGs mapped to 450 timeline frames (`5.20 MB` flash / `26.2 MB` text) |
+| `Obsessed with Anna{wuwa}.mp4` | Repo | Original `960×720` (`4:3`) source edit |
+| `LICENSE` | Repo | MIT License (code & docs only — see below) |
 
 ---
 
