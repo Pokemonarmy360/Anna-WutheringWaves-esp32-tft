@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Anna</strong> from <strong>Wuthering Waves (WuWa)</strong> — full-color edit on any <strong>ESP32 / ESP32-S3 / ESP32-C5</strong> + <strong>ILI9341 320×240 SPI TFT</strong>.<br>
-  <strong>320×240 @ 30 FPS (15.0s)</strong> · <strong>5.20 MB in flash</strong> · <strong>No SD card</strong> · Built with <a href="https://pokemonarmy360.github.io/esp32-video2h/"><strong>ESP32 Video2H</strong></a>
+  <strong>320×240 @ 30 FPS (15.0s)</strong> · <strong>5.20 MB in flash</strong> · <strong>No SD card</strong> · Built with <a href="https://pokemonarmy360.github.io/esp32-video2h/"><strong>ESP32 Video2H</strong></a> (<a href="https://github.com/Pokemonarmy360/esp32-video2h">repo</a>)
 </p>
 
 ---
@@ -16,6 +16,10 @@
 <p align="center">
   <img width="320" height="240" alt="Obsessed with Anna WuWa preview GIF" src="https://github.com/user-attachments/assets/b50d8005-1515-4830-a54d-86999567c05a" />
 </p>
+
+> [!TIP]
+> **Made with [ESP32 Video2H](https://pokemonarmy360.github.io/esp32-video2h/) ([GitHub repo](https://github.com/Pokemonarmy360/esp32-video2h))!**
+> This project's `video_data.h` was generated using the free, browser-based **ESP32 Video2H** web app — no installs, no Python, no FFmpeg, and zero uploads. Open it to make your own clip (or a smaller `3 MB Huge APP` copy) in seconds.
 
 > [!IMPORTANT]
 > **Download `video_data.h` from [Releases](https://github.com/Pokemonarmy360/wuwa-anna-esp32-tft/releases/latest)!**
@@ -114,7 +118,7 @@ GPIO 1   -------------------------> T_CS      (optional touch, kept HIGH)
 
 ## Want to Make Your Own Smaller Copy (No Custom Partition)?
 
-To make a lighter copy that fits standard **`3.0 MB Huge APP`** (or swap in any other WuWa edit!), drop the MP4 into [**ESP32 Video2H**](https://pokemonarmy360.github.io/esp32-video2h/) and tap **`Full-Motion Anime`** (`15 FPS`, JPEG quality `75`).
+To make a lighter copy that fits standard **`3.0 MB Huge APP`** (or swap in any other WuWa edit!), drop the MP4 into the free [**ESP32 Video2H** web app](https://pokemonarmy360.github.io/esp32-video2h/) ([source repo](https://github.com/Pokemonarmy360/esp32-video2h)) and tap **`Full-Motion Anime`** (`15 FPS`, JPEG quality `75`).
 
 ---
 
